@@ -486,10 +486,23 @@
    ],
    "revisados": [],
    "errores": []
+  },
+  {
+   "fecha": "2026-12-16T21:34:29+00:00",
+   "modo": "incremental",
+   "pedidos": {
+    "saldos": 13,
+    "cpp": 13
+   },
+   "nuevos": [
+    "cpp 2026-11"
+   ],
+   "revisados": [],
+   "errores": []
   }
  ],
  "ultimo_periodo": {
   "saldos": "2026-10",
-  "cpp": "2026-10"
+  "cpp": "2026-11"
  }
 }

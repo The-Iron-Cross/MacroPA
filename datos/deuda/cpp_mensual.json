@@ -33130,6 +33130,279 @@
    ],
    "estado": "validado",
    "primera_deteccion": "2026-11-18"
+  },
+  "2026-11": {
+   "fecha_corte": "2026-11-30",
+   "saldo_total": 62656.104372,
+   "cpp_total": 4.67549967316462,
+   "categorias": [
+    {
+     "nombre": "Tasa menor al 3.00%",
+     "saldo": 838.389967,
+     "cpp": 0.300671708252921,
+     "detalle": [
+      {
+       "nombre": "Financiamiento Privado",
+       "saldo": 0.914407,
+       "cpp": 0.0
+      },
+      {
+       "nombre": "Bilaterales",
+       "saldo": 837.47556,
+       "cpp": 0.301
+      }
+     ]
+    },
+    {
+     "nombre": "Tasa de Interés de 3.00% a 6.00%",
+     "saldo": 61072.707334,
+     "cpp": 4.71932132188758,
+     "detalle": [
+      {
+       "nombre": "BEI",
+       "saldo": 48.491509,
+       "cpp": 3.0006999999999997
+      },
+      {
+       "nombre": "Banca Comercial",
+       "saldo": 10964.114156,
+       "cpp": 3.2260999999999997
+      },
+      {
+       "nombre": "Bancos Oficiales",
+       "saldo": 1177.901995,
+       "cpp": 3.7800000000000002
+      },
+      {
+       "nombre": "Bonos del Tesoro",
+       "saldo": 3864.163,
+       "cpp": 4.2076
+      },
+      {
+       "nombre": "BID",
+       "saldo": 4119.861603,
+       "cpp": 4.5372
+      },
+      {
+       "nombre": "Letras del Tesoro",
+       "saldo": 2464.39,
+       "cpp": 4.9155999999999995
+      },
+      {
+       "nombre": "BIRF",
+       "saldo": 2236.080051,
+       "cpp": 4.9424
+      },
+      {
+       "nombre": "OFID",
+       "saldo": 123.84472,
+       "cpp": 5.1122
+      },
+      {
+       "nombre": "Bonos Globales",
+       "saldo": 31096.703,
+       "cpp": 5.1537
+      },
+      {
+       "nombre": "Notas del Tesoro",
+       "saldo": 2691.124,
+       "cpp": 5.8236
+      },
+      {
+       "nombre": "CAF",
+       "saldo": 2286.0333,
+       "cpp": 5.9348
+      }
+     ]
+    },
+    {
+     "nombre": "Tasa de Interés mayor a 6.00%",
+     "saldo": 745.007071,
+     "cpp": 6.0754,
+     "detalle": [
+      {
+       "nombre": "BCIE",
+       "saldo": 745.007071,
+       "cpp": 6.0754
+      }
+     ]
+    },
+    {
+     "nombre": "Costo Promedio Ponderado por Tipo de Deuda",
+     "saldo": 62656.104376,
+     "cpp": 4.6763654266689105,
+     "detalle": [
+      {
+       "nombre": "Deuda Externa",
+       "saldo": 52457.610974,
+       "cpp": 4.661
+      },
+      {
+       "nombre": "Deuda Interna",
+       "saldo": 10198.493402,
+       "cpp": 4.7554
+      }
+     ]
+    },
+    {
+     "nombre": "Costo Promedio Ponderado por Cartera",
+     "saldo": 62656.104374,
+     "cpp": 4.6763292703461,
+     "detalle": [
+      {
+       "nombre": "Financiamiento Privado",
+       "saldo": 0.914407,
+       "cpp": 0.0
+      },
+      {
+       "nombre": "Bilaterales",
+       "saldo": 837.47556,
+       "cpp": 0.301
+      },
+      {
+       "nombre": "Banca Comercial",
+       "saldo": 10964.114156,
+       "cpp": 3.2260999999999997
+      },
+      {
+       "nombre": "Bancos Oficiales",
+       "saldo": 1177.901995,
+       "cpp": 3.7800000000000002
+      },
+      {
+       "nombre": "Bonos del Tesoro",
+       "saldo": 3864.163,
+       "cpp": 4.2076
+      },
+      {
+       "nombre": "Letras del Tesoro",
+       "saldo": 2464.39,
+       "cpp": 4.9155999999999995
+      },
+      {
+       "nombre": "Multilaterales",
+       "saldo": 9559.318256,
+       "cpp": 5.0858
+      },
+      {
+       "nombre": "Bonos Globales",
+       "saldo": 31096.703,
+       "cpp": 5.1537
+      },
+      {
+       "nombre": "Notas del Tesoro",
+       "saldo": 2691.124,
+       "cpp": 5.8236
+      }
+     ]
+    }
+   ],
+   "periodo": "2026-11",
+   "url": "https://fpweb.mef.gob.pa/Views/Reporte/ReportViewer.aspx?reporte=Rpt_CostoPromedioPonderadoMensual&ANIOS=2026&MES=11&IDIOMAS=E",
+   "validaciones": [
+    {
+     "prueba": "CPP Tasa menor al 3.00%: saldo = suma del detalle",
+     "esperado": 838.389967,
+     "obtenido": 838.389967,
+     "diferencia": 0.0,
+     "ok": true,
+     "obligatoria": true
+    },
+    {
+     "prueba": "CPP Tasa menor al 3.00%: promedio = ponderado del detalle",
+     "esperado": 0.300672,
+     "obtenido": 0.300672,
+     "diferencia": -0.0,
+     "ok": true,
+     "obligatoria": false
+    },
+    {
+     "prueba": "CPP Tasa de Interés de 3.00% a 6.00%: saldo = suma del detalle",
+     "esperado": 61072.707334,
+     "obtenido": 61072.707334,
+     "diferencia": 0.0,
+     "ok": true,
+     "obligatoria": true
+    },
+    {
+     "prueba": "CPP Tasa de Interés de 3.00% a 6.00%: promedio = ponderado del detalle",
+     "esperado": 4.719321,
+     "obtenido": 4.719321,
+     "diferencia": -0.0,
+     "ok": true,
+     "obligatoria": false
+    },
+    {
+     "prueba": "CPP Tasa de Interés mayor a 6.00%: saldo = suma del detalle",
+     "esperado": 745.007071,
+     "obtenido": 745.007071,
+     "diferencia": 0.0,
+     "ok": true,
+     "obligatoria": true
+    },
+    {
+     "prueba": "CPP Tasa de Interés mayor a 6.00%: promedio = ponderado del detalle",
+     "esperado": 6.0754,
+     "obtenido": 6.0754,
+     "diferencia": 0.0,
+     "ok": true,
+     "obligatoria": false
+    },
+    {
+     "prueba": "CPP Costo Promedio Ponderado por Tipo de Deuda: saldo = suma del detalle",
+     "esperado": 62656.104376,
+     "obtenido": 62656.104376,
+     "diferencia": 0.0,
+     "ok": true,
+     "obligatoria": true
+    },
+    {
+     "prueba": "CPP Costo Promedio Ponderado por Tipo de Deuda: promedio = ponderado del detalle",
+     "esperado": 4.676365,
+     "obtenido": 4.676365,
+     "diferencia": -0.0,
+     "ok": true,
+     "obligatoria": false
+    },
+    {
+     "prueba": "CPP Costo Promedio Ponderado por Cartera: saldo = suma del detalle",
+     "esperado": 62656.104374,
+     "obtenido": 62656.104374,
+     "diferencia": 0.0,
+     "ok": true,
+     "obligatoria": true
+    },
+    {
+     "prueba": "CPP Costo Promedio Ponderado por Cartera: promedio = ponderado del detalle",
+     "esperado": 4.676329,
+     "obtenido": 4.676329,
+     "diferencia": -0.0,
+     "ok": true,
+     "obligatoria": false
+    },
+    {
+     "prueba": "CPP total entre el CPP externo y el interno",
+     "esperado": [
+      4.661,
+      4.7554
+     ],
+     "obtenido": 4.67549967316462,
+     "diferencia": null,
+     "ok": true,
+     "obligatoria": false,
+     "clave": "cpp_total_en_rango"
+    },
+    {
+     "prueba": "CPP: saldo total = suma de rangos de tasa",
+     "esperado": 62656.104372,
+     "obtenido": 62656.104372,
+     "diferencia": 0.0,
+     "ok": true,
+     "obligatoria": false
+    }
+   ],
+   "estado": "validado",
+   "primera_deteccion": "2026-12-16"
   }
  },
  "fuente": "Ministerio de Economía y Finanzas, Dirección de Financiamiento Público",
@@ -33137,7 +33410,7 @@
  "unidad": "millones de USD",
  "universo": "Deuda pública total registrada por la DFP-MEF: Gobierno Central más instituciones descentralizadas con deuda registrada (el reporte 'Estado de la Deuda Pública Total por Sector Público' la separa). No es la deuda del SPNF ni del Sector Público consolidado.",
  "fecha_publicacion": "El MEF no publica la fecha de publicación de cada mes; 'primera_deteccion' es el día en que este proceso lo vio por primera vez.",
- "actualizado": "2026-11-18",
+ "actualizado": "2026-12-16",
  "reporte": {
   "id": 44,
   "nombre": "Rpt_CostoPromedioPonderadoMensual",
