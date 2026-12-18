@@ -33399,6 +33399,14 @@
      "diferencia": 0.0,
      "ok": true,
      "obligatoria": false
+    },
+    {
+     "prueba": "CPP: saldo total = deuda externa + interna del reporte de saldos",
+     "esperado": 62656.104377,
+     "obtenido": 62656.104372,
+     "diferencia": -5e-06,
+     "ok": true,
+     "obligatoria": false
     }
    ],
    "estado": "validado",
@@ -33410,7 +33418,7 @@
  "unidad": "millones de USD",
  "universo": "Deuda pública total registrada por la DFP-MEF: Gobierno Central más instituciones descentralizadas con deuda registrada (el reporte 'Estado de la Deuda Pública Total por Sector Público' la separa). No es la deuda del SPNF ni del Sector Público consolidado.",
  "fecha_publicacion": "El MEF no publica la fecha de publicación de cada mes; 'primera_deteccion' es el día en que este proceso lo vio por primera vez.",
- "actualizado": "2026-12-16",
+ "actualizado": "2026-12-18",
  "reporte": {
   "id": 44,
   "nombre": "Rpt_CostoPromedioPonderadoMensual",

@@ -3,7 +3,7 @@
  "sitio": "https://fpublico.mef.gob.pa/es/Paginas/base-datos.aspx",
  "unidad": "millones de USD; CPP en % anual",
  "universo": "Deuda pública total registrada por la DFP-MEF: Gobierno Central más instituciones descentralizadas con deuda registrada (el reporte 'Estado de la Deuda Pública Total por Sector Público' la separa). No es la deuda del SPNF ni del Sector Público consolidado.",
- "actualizado": "2026-12-16",
+ "actualizado": "2026-12-18",
  "columnas": [
   "periodo",
   "total",
@@ -1720,12 +1720,20 @@
    4.653,
    4.749,
    "vv"
-  ]
- ],
- "cpp_sin_saldo": [
+  ],
   [
    "2026-11",
-   4.675
+   62656.1,
+   52457.61,
+   10198.49,
+   416.12,
+   312.26,
+   76.44,
+   4.675,
+   4.661,
+   4.755,
+   "vv"
   ]
- ]
+ ],
+ "cpp_sin_saldo": []
 }

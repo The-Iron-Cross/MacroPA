@@ -95840,6 +95840,761 @@
    ],
    "estado": "validado",
    "primera_deteccion": "2026-11-18"
+  },
+  "2026-11": {
+   "periodo": "2026-11",
+   "fecha_corte": "2026-11-30",
+   "externa": {
+    "nombre": "Deuda Externa",
+    "saldo_inicial": 52741.388551,
+    "desembolsos": 19.237011,
+    "amortizacion": 84.057117,
+    "intereses": 74.528909,
+    "prima": 0.0,
+    "comisiones": 1.242099,
+    "pagos_total": 159.828125,
+    "variacion_cambiaria": -218.957471,
+    "ajustes_descuentos": 0.0,
+    "saldo_final": 52457.610974,
+    "fecha_inicial": "2026-10-31",
+    "fecha_corte": "2026-11-30",
+    "componentes": [
+     {
+      "nombre": "MULTILATERALES",
+      "saldo_inicial": 9624.369702,
+      "desembolsos": 19.085,
+      "amortizacion": 84.057117,
+      "intereses": 49.216792,
+      "prima": 0.0,
+      "comisiones": 1.242099,
+      "pagos_total": 134.516007,
+      "variacion_cambiaria": -0.079328,
+      "ajustes_descuentos": 0.0,
+      "saldo_final": 9559.318257,
+      "fuentes": [
+       {
+        "nombre": "BID",
+        "saldo_inicial": 4152.935249,
+        "desembolsos": 4.0,
+        "amortizacion": 36.994317,
+        "intereses": 20.789662,
+        "prima": 0.0,
+        "comisiones": 0.682159,
+        "pagos_total": 58.466138,
+        "variacion_cambiaria": -0.079328,
+        "ajustes_descuentos": 0.0,
+        "saldo_final": 4119.861604
+       },
+       {
+        "nombre": "BIRF",
+        "saldo_inicial": 2257.35801,
+        "desembolsos": 0.0,
+        "amortizacion": 21.277959,
+        "intereses": 12.696762,
+        "prima": 0.0,
+        "comisiones": 0.0,
+        "pagos_total": 33.97472,
+        "variacion_cambiaria": 0.0,
+        "ajustes_descuentos": 0.0,
+        "saldo_final": 2236.080052
+       },
+       {
+        "nombre": "CAF",
+        "saldo_inicial": 2291.538475,
+        "desembolsos": 15.085,
+        "amortizacion": 20.590175,
+        "intereses": 12.142056,
+        "prima": 0.0,
+        "comisiones": 0.118273,
+        "pagos_total": 32.850504,
+        "variacion_cambiaria": 0.0,
+        "ajustes_descuentos": 0.0,
+        "saldo_final": 2286.0333
+       },
+       {
+        "nombre": "BEI",
+        "saldo_inicial": 50.158176,
+        "desembolsos": 0.0,
+        "amortizacion": 1.666667,
+        "intereses": 0.595369,
+        "prima": 0.0,
+        "comisiones": 0.441667,
+        "pagos_total": 2.703702,
+        "variacion_cambiaria": 0.0,
+        "ajustes_descuentos": 0.0,
+        "saldo_final": 48.49151
+       },
+       {
+        "nombre": "OPEP OFID",
+        "saldo_inicial": 127.37272,
+        "desembolsos": 0.0,
+        "amortizacion": 3.528,
+        "intereses": 2.992943,
+        "prima": 0.0,
+        "comisiones": 0.0,
+        "pagos_total": 6.520943,
+        "variacion_cambiaria": 0.0,
+        "ajustes_descuentos": 0.0,
+        "saldo_final": 123.84472
+       },
+       {
+        "nombre": "BCIE",
+        "saldo_inicial": 745.007072,
+        "desembolsos": 0.0,
+        "amortizacion": 0.0,
+        "intereses": 0.0,
+        "prima": 0.0,
+        "comisiones": 0.0,
+        "pagos_total": 0.0,
+        "variacion_cambiaria": 0.0,
+        "ajustes_descuentos": 0.0,
+        "saldo_final": 745.007072
+       }
+      ]
+     },
+     {
+      "nombre": "BANCOS (DIRECTOS)",
+      "saldo_inicial": 11170.80477,
+      "desembolsos": 0.0,
+      "amortizacion": 0.0,
+      "intereses": 0.0,
+      "prima": 0.0,
+      "comisiones": 0.0,
+      "pagos_total": 0.0,
+      "variacion_cambiaria": -206.690614,
+      "ajustes_descuentos": 0.0,
+      "saldo_final": 10964.114157,
+      "fuentes": [
+       {
+        "nombre": "PTMOS. DIR. BCOS.",
+        "saldo_inicial": 11170.80477,
+        "desembolsos": 0.0,
+        "amortizacion": 0.0,
+        "intereses": 0.0,
+        "prima": 0.0,
+        "comisiones": 0.0,
+        "pagos_total": 0.0,
+        "variacion_cambiaria": -206.690614,
+        "ajustes_descuentos": 0.0,
+        "saldo_final": 10964.114157
+       }
+      ]
+     },
+     {
+      "nombre": "BILATERALES",
+      "saldo_inicial": 849.511079,
+      "desembolsos": 0.152011,
+      "amortizacion": 0.0,
+      "intereses": 0.0,
+      "prima": 0.0,
+      "comisiones": 0.0,
+      "pagos_total": 0.0,
+      "variacion_cambiaria": -12.18753,
+      "ajustes_descuentos": 0.0,
+      "saldo_final": 837.475561,
+      "fuentes": [
+       {
+        "nombre": "BOS. C/GAR. OFIC.",
+        "saldo_inicial": 5.106378,
+        "desembolsos": 0.0,
+        "amortizacion": 0.0,
+        "intereses": 0.0,
+        "prima": 0.0,
+        "comisiones": 0.0,
+        "pagos_total": 0.0,
+        "variacion_cambiaria": 0.0,
+        "ajustes_descuentos": 0.0,
+        "saldo_final": 5.106378
+       },
+       {
+        "nombre": "PTMOS. DIR. GOBNOS.",
+        "saldo_inicial": 844.404701,
+        "desembolsos": 0.152011,
+        "amortizacion": 0.0,
+        "intereses": 0.0,
+        "prima": 0.0,
+        "comisiones": 0.0,
+        "pagos_total": 0.0,
+        "variacion_cambiaria": -12.18753,
+        "ajustes_descuentos": 0.0,
+        "saldo_final": 832.369183
+       }
+      ]
+     },
+     {
+      "nombre": "BONOS",
+      "saldo_inicial": 31096.703,
+      "desembolsos": 0.0,
+      "amortizacion": 0.0,
+      "intereses": 25.312117,
+      "prima": 0.0,
+      "comisiones": 0.0,
+      "pagos_total": 25.312117,
+      "variacion_cambiaria": 0.0,
+      "ajustes_descuentos": 0.0,
+      "saldo_final": 31096.703,
+      "fuentes": [
+       {
+        "nombre": "GLOBAL 34",
+        "saldo_inicial": 1574.479,
+        "desembolsos": 0.0,
+        "amortizacion": 0.0,
+        "intereses": 0.0,
+        "prima": 0.0,
+        "comisiones": 0.0,
+        "pagos_total": 0.0,
+        "variacion_cambiaria": 0.0,
+        "ajustes_descuentos": 0.0,
+        "saldo_final": 1574.479
+       },
+       {
+        "nombre": "GLOBAL 36",
+        "saldo_inicial": 3033.893,
+        "desembolsos": 0.0,
+        "amortizacion": 0.0,
+        "intereses": 0.0,
+        "prima": 0.0,
+        "comisiones": 0.0,
+        "pagos_total": 0.0,
+        "variacion_cambiaria": 0.0,
+        "ajustes_descuentos": 0.0,
+        "saldo_final": 3033.893
+       },
+       {
+        "nombre": "GLOBAL 53",
+        "saldo_inicial": 1446.139,
+        "desembolsos": 0.0,
+        "amortizacion": 0.0,
+        "intereses": 0.0,
+        "prima": 0.0,
+        "comisiones": 0.0,
+        "pagos_total": 0.0,
+        "variacion_cambiaria": 0.0,
+        "ajustes_descuentos": 0.0,
+        "saldo_final": 1446.139
+       },
+       {
+        "nombre": "GLOBAL 27",
+        "saldo_inicial": 975.0,
+        "desembolsos": 0.0,
+        "amortizacion": 0.0,
+        "intereses": 0.0,
+        "prima": 0.0,
+        "comisiones": 0.0,
+        "pagos_total": 0.0,
+        "variacion_cambiaria": 0.0,
+        "ajustes_descuentos": 0.0,
+        "saldo_final": 975.0
+       },
+       {
+        "nombre": "GLOBAL 29",
+        "saldo_inicial": 407.335,
+        "desembolsos": 0.0,
+        "amortizacion": 0.0,
+        "intereses": 0.0,
+        "prima": 0.0,
+        "comisiones": 0.0,
+        "pagos_total": 0.0,
+        "variacion_cambiaria": 0.0,
+        "ajustes_descuentos": 0.0,
+        "saldo_final": 407.335
+       },
+       {
+        "nombre": "GLOBAL 28",
+        "saldo_inicial": 1749.988,
+        "desembolsos": 0.0,
+        "amortizacion": 0.0,
+        "intereses": 0.0,
+        "prima": 0.0,
+        "comisiones": 0.0,
+        "pagos_total": 0.0,
+        "variacion_cambiaria": 0.0,
+        "ajustes_descuentos": 0.0,
+        "saldo_final": 1749.988
+       },
+       {
+        "nombre": "GLOBAL 47",
+        "saldo_inicial": 1124.983,
+        "desembolsos": 0.0,
+        "amortizacion": 0.0,
+        "intereses": 25.312117,
+        "prima": 0.0,
+        "comisiones": 0.0,
+        "pagos_total": 25.312117,
+        "variacion_cambiaria": 0.0,
+        "ajustes_descuentos": 0.0,
+        "saldo_final": 1124.983
+       },
+       {
+        "nombre": "GLOBAL 50",
+        "saldo_inicial": 2218.932,
+        "desembolsos": 0.0,
+        "amortizacion": 0.0,
+        "intereses": 0.0,
+        "prima": 0.0,
+        "comisiones": 0.0,
+        "pagos_total": 0.0,
+        "variacion_cambiaria": 0.0,
+        "ajustes_descuentos": 0.0,
+        "saldo_final": 2218.932
+       },
+       {
+        "nombre": "GLOBALES 30",
+        "saldo_inicial": 1550.0,
+        "desembolsos": 0.0,
+        "amortizacion": 0.0,
+        "intereses": 0.0,
+        "prima": 0.0,
+        "comisiones": 0.0,
+        "pagos_total": 0.0,
+        "variacion_cambiaria": 0.0,
+        "ajustes_descuentos": 0.0,
+        "saldo_final": 1550.0
+       },
+       {
+        "nombre": "GLOBALES 60",
+        "saldo_inicial": 2337.026,
+        "desembolsos": 0.0,
+        "amortizacion": 0.0,
+        "intereses": 0.0,
+        "prima": 0.0,
+        "comisiones": 0.0,
+        "pagos_total": 0.0,
+        "variacion_cambiaria": 0.0,
+        "ajustes_descuentos": 0.0,
+        "saldo_final": 2337.026
+       },
+       {
+        "nombre": "GLOBAL 56",
+        "saldo_inicial": 1972.59,
+        "desembolsos": 0.0,
+        "amortizacion": 0.0,
+        "intereses": 0.0,
+        "prima": 0.0,
+        "comisiones": 0.0,
+        "pagos_total": 0.0,
+        "variacion_cambiaria": 0.0,
+        "ajustes_descuentos": 0.0,
+        "saldo_final": 1972.59
+       },
+       {
+        "nombre": "GLOBAL 32",
+        "saldo_inicial": 2500.0,
+        "desembolsos": 0.0,
+        "amortizacion": 0.0,
+        "intereses": 0.0,
+        "prima": 0.0,
+        "comisiones": 0.0,
+        "pagos_total": 0.0,
+        "variacion_cambiaria": 0.0,
+        "ajustes_descuentos": 0.0,
+        "saldo_final": 2500.0
+       },
+       {
+        "nombre": "GLOBAL 2033",
+        "saldo_inicial": 1000.0,
+        "desembolsos": 0.0,
+        "amortizacion": 0.0,
+        "intereses": 0.0,
+        "prima": 0.0,
+        "comisiones": 0.0,
+        "pagos_total": 0.0,
+        "variacion_cambiaria": 0.0,
+        "ajustes_descuentos": 0.0,
+        "saldo_final": 1000.0
+       },
+       {
+        "nombre": "GLOBAL 2063",
+        "saldo_inicial": 1500.0,
+        "desembolsos": 0.0,
+        "amortizacion": 0.0,
+        "intereses": 0.0,
+        "prima": 0.0,
+        "comisiones": 0.0,
+        "pagos_total": 0.0,
+        "variacion_cambiaria": 0.0,
+        "ajustes_descuentos": 0.0,
+        "saldo_final": 1500.0
+       },
+       {
+        "nombre": "GLOBAL 2035",
+        "saldo_inicial": 2500.0,
+        "desembolsos": 0.0,
+        "amortizacion": 0.0,
+        "intereses": 0.0,
+        "prima": 0.0,
+        "comisiones": 0.0,
+        "pagos_total": 0.0,
+        "variacion_cambiaria": 0.0,
+        "ajustes_descuentos": 0.0,
+        "saldo_final": 2500.0
+       },
+       {
+        "nombre": "GLOBAL 54",
+        "saldo_inicial": 1400.0,
+        "desembolsos": 0.0,
+        "amortizacion": 0.0,
+        "intereses": 0.0,
+        "prima": 0.0,
+        "comisiones": 0.0,
+        "pagos_total": 0.0,
+        "variacion_cambiaria": 0.0,
+        "ajustes_descuentos": 0.0,
+        "saldo_final": 1400.0
+       },
+       {
+        "nombre": "GLOBAL 31",
+        "saldo_inicial": 389.135,
+        "desembolsos": 0.0,
+        "amortizacion": 0.0,
+        "intereses": 0.0,
+        "prima": 0.0,
+        "comisiones": 0.0,
+        "pagos_total": 0.0,
+        "variacion_cambiaria": 0.0,
+        "ajustes_descuentos": 0.0,
+        "saldo_final": 389.135
+       },
+       {
+        "nombre": "GLOBAL 38",
+        "saldo_inicial": 2667.203,
+        "desembolsos": 0.0,
+        "amortizacion": 0.0,
+        "intereses": 0.0,
+        "prima": 0.0,
+        "comisiones": 0.0,
+        "pagos_total": 0.0,
+        "variacion_cambiaria": 0.0,
+        "ajustes_descuentos": 0.0,
+        "saldo_final": 2667.203
+       },
+       {
+        "nombre": "GLOBAL 57",
+        "saldo_inicial": 750.0,
+        "desembolsos": 0.0,
+        "amortizacion": 0.0,
+        "intereses": 0.0,
+        "prima": 0.0,
+        "comisiones": 0.0,
+        "pagos_total": 0.0,
+        "variacion_cambiaria": 0.0,
+        "ajustes_descuentos": 0.0,
+        "saldo_final": 750.0
+       }
+      ]
+     }
+    ]
+   },
+   "interna": {
+    "nombre": "Deuda Interna",
+    "saldo_inicial": 10017.036403,
+    "desembolsos": 396.882367,
+    "amortizacion": 228.201,
+    "intereses": 1.910959,
+    "prima": 0.0,
+    "comisiones": 0.133067,
+    "pagos_total": 230.245026,
+    "variacion_cambiaria": 0.0,
+    "ajustes_descuentos": 12.775633,
+    "saldo_final": 10198.493403,
+    "fecha_inicial": "2026-10-31",
+    "fecha_corte": "2026-11-30",
+    "componentes": [
+     {
+      "nombre": "FUENTE DEL SECTOR PRIVADO",
+      "saldo_inicial": 9014.134407,
+      "desembolsos": 221.882367,
+      "amortizacion": 228.201,
+      "intereses": 0.0,
+      "prima": 0.0,
+      "comisiones": 0.133067,
+      "pagos_total": 228.334067,
+      "variacion_cambiaria": 0.0,
+      "ajustes_descuentos": 12.775633,
+      "saldo_final": 9020.591407,
+      "fuentes": [
+       {
+        "nombre": "PRIVADOS",
+        "saldo_inicial": 0.914407,
+        "desembolsos": 0.0,
+        "amortizacion": 0.0,
+        "intereses": 0.0,
+        "prima": 0.0,
+        "comisiones": 0.0,
+        "pagos_total": 0.0,
+        "variacion_cambiaria": 0.0,
+        "ajustes_descuentos": 0.0,
+        "saldo_final": 0.914407
+       },
+       {
+        "nombre": "BONOS INTERNOS",
+        "saldo_inicial": 3864.163,
+        "desembolsos": 0.0,
+        "amortizacion": 0.0,
+        "intereses": 0.0,
+        "prima": 0.0,
+        "comisiones": 0.0,
+        "pagos_total": 0.0,
+        "variacion_cambiaria": 0.0,
+        "ajustes_descuentos": 0.0,
+        "saldo_final": 3864.163
+       },
+       {
+        "nombre": "LETRAS DEL TESORO",
+        "saldo_inicial": 2481.583,
+        "desembolsos": 199.811737,
+        "amortizacion": 228.201,
+        "intereses": 0.0,
+        "prima": 0.0,
+        "comisiones": 0.121344,
+        "pagos_total": 228.322344,
+        "variacion_cambiaria": 0.0,
+        "ajustes_descuentos": 11.196263,
+        "saldo_final": 2464.39
+       },
+       {
+        "nombre": "NOTAS DEL TESORO",
+        "saldo_inicial": 2667.474,
+        "desembolsos": 22.07063,
+        "amortizacion": 0.0,
+        "intereses": 0.0,
+        "prima": 0.0,
+        "comisiones": 0.011723,
+        "pagos_total": 0.011723,
+        "variacion_cambiaria": 0.0,
+        "ajustes_descuentos": 1.57937,
+        "saldo_final": 2691.124
+       }
+      ]
+     },
+     {
+      "nombre": "FUENTE DEL SECTOR PÚBLICO",
+      "saldo_inicial": 1002.901995,
+      "desembolsos": 175.0,
+      "amortizacion": 0.0,
+      "intereses": 1.910959,
+      "prima": 0.0,
+      "comisiones": 0.0,
+      "pagos_total": 1.910959,
+      "variacion_cambiaria": 0.0,
+      "ajustes_descuentos": 0.0,
+      "saldo_final": 1177.901995,
+      "fuentes": [
+       {
+        "nombre": "BANCOS OFICIALES",
+        "saldo_inicial": 1002.901995,
+        "desembolsos": 175.0,
+        "amortizacion": 0.0,
+        "intereses": 1.910959,
+        "prima": 0.0,
+        "comisiones": 0.0,
+        "pagos_total": 1.910959,
+        "variacion_cambiaria": 0.0,
+        "ajustes_descuentos": 0.0,
+        "saldo_final": 1177.901995
+       }
+      ]
+     }
+    ]
+   },
+   "url": {
+    "externa": "https://fpweb.mef.gob.pa/Views/Reporte/ReportViewer.aspx?reporte=Rpt_SaldoDeudaPublica&TIPO_DEUDA=E&ANIOS=2026&MES=11&IDIOMAS=E",
+    "interna": "https://fpweb.mef.gob.pa/Views/Reporte/ReportViewer.aspx?reporte=Rpt_SaldoDeudaPublica&TIPO_DEUDA=I&ANIOS=2026&MES=11&IDIOMAS=E"
+   },
+   "total": {
+    "saldo_final": 62656.104377,
+    "metodo": "externa + interna del mismo reporte"
+   },
+   "participacion_pct_externa": 83.7231,
+   "participacion_pct_interna": 16.2769,
+   "validaciones": [
+    {
+     "prueba": "externa: saldo_inicial = suma por tipo de crédito",
+     "esperado": 52741.388551,
+     "obtenido": 52741.388551,
+     "diferencia": 0.0,
+     "ok": true,
+     "obligatoria": true
+    },
+    {
+     "prueba": "externa: saldo_final = suma por tipo de crédito",
+     "esperado": 52457.610974,
+     "obtenido": 52457.610975,
+     "diferencia": 1e-06,
+     "ok": true,
+     "obligatoria": true
+    },
+    {
+     "prueba": "externa: desembolsos = suma por tipo de crédito",
+     "esperado": 19.237011,
+     "obtenido": 19.237011,
+     "diferencia": 0.0,
+     "ok": true,
+     "obligatoria": true
+    },
+    {
+     "prueba": "externa: amortizacion = suma por tipo de crédito",
+     "esperado": 84.057117,
+     "obtenido": 84.057117,
+     "diferencia": 0.0,
+     "ok": true,
+     "obligatoria": true
+    },
+    {
+     "prueba": "externa: intereses = suma por tipo de crédito",
+     "esperado": 74.528909,
+     "obtenido": 74.528909,
+     "diferencia": 0.0,
+     "ok": true,
+     "obligatoria": true
+    },
+    {
+     "prueba": "externa: MULTILATERALES saldo = suma por fuente",
+     "esperado": 9559.318257,
+     "obtenido": 9559.318258,
+     "diferencia": 1e-06,
+     "ok": true,
+     "obligatoria": true
+    },
+    {
+     "prueba": "externa: BANCOS (DIRECTOS) saldo = suma por fuente",
+     "esperado": 10964.114157,
+     "obtenido": 10964.114157,
+     "diferencia": 0.0,
+     "ok": true,
+     "obligatoria": true
+    },
+    {
+     "prueba": "externa: BILATERALES saldo = suma por fuente",
+     "esperado": 837.475561,
+     "obtenido": 837.475561,
+     "diferencia": 0.0,
+     "ok": true,
+     "obligatoria": true
+    },
+    {
+     "prueba": "externa: BONOS saldo = suma por fuente",
+     "esperado": 31096.703,
+     "obtenido": 31096.703,
+     "diferencia": -0.0,
+     "ok": true,
+     "obligatoria": true
+    },
+    {
+     "prueba": "externa: pagos = amortización + intereses + prima + comisiones",
+     "esperado": 159.828125,
+     "obtenido": 159.828125,
+     "diferencia": 0.0,
+     "ok": true,
+     "obligatoria": false
+    },
+    {
+     "prueba": "externa: saldo final = inicial + desembolsos − amortización + variación cambiaria + ajustes",
+     "esperado": 52457.610974,
+     "obtenido": 52457.610974,
+     "diferencia": -0.0,
+     "ok": true,
+     "obligatoria": false
+    },
+    {
+     "prueba": "externa: saldo inicial = saldo final del mes anterior",
+     "esperado": 52741.388551,
+     "obtenido": 52741.388551,
+     "diferencia": 0.0,
+     "ok": true,
+     "obligatoria": false
+    },
+    {
+     "prueba": "interna: saldo_inicial = suma por tipo de crédito",
+     "esperado": 10017.036403,
+     "obtenido": 10017.036402,
+     "diferencia": -1e-06,
+     "ok": true,
+     "obligatoria": true
+    },
+    {
+     "prueba": "interna: saldo_final = suma por tipo de crédito",
+     "esperado": 10198.493403,
+     "obtenido": 10198.493402,
+     "diferencia": -1e-06,
+     "ok": true,
+     "obligatoria": true
+    },
+    {
+     "prueba": "interna: desembolsos = suma por tipo de crédito",
+     "esperado": 396.882367,
+     "obtenido": 396.882367,
+     "diferencia": 0.0,
+     "ok": true,
+     "obligatoria": true
+    },
+    {
+     "prueba": "interna: amortizacion = suma por tipo de crédito",
+     "esperado": 228.201,
+     "obtenido": 228.201,
+     "diferencia": 0.0,
+     "ok": true,
+     "obligatoria": true
+    },
+    {
+     "prueba": "interna: intereses = suma por tipo de crédito",
+     "esperado": 1.910959,
+     "obtenido": 1.910959,
+     "diferencia": 0.0,
+     "ok": true,
+     "obligatoria": true
+    },
+    {
+     "prueba": "interna: FUENTE DEL SECTOR PRIVADO saldo = suma por fuente",
+     "esperado": 9020.591407,
+     "obtenido": 9020.591407,
+     "diferencia": 0.0,
+     "ok": true,
+     "obligatoria": true
+    },
+    {
+     "prueba": "interna: FUENTE DEL SECTOR PÚBLICO saldo = suma por fuente",
+     "esperado": 1177.901995,
+     "obtenido": 1177.901995,
+     "diferencia": 0.0,
+     "ok": true,
+     "obligatoria": true
+    },
+    {
+     "prueba": "interna: pagos = amortización + intereses + prima + comisiones",
+     "esperado": 230.245026,
+     "obtenido": 230.245026,
+     "diferencia": 0.0,
+     "ok": true,
+     "obligatoria": false
+    },
+    {
+     "prueba": "interna: saldo final = inicial + desembolsos − amortización + variación cambiaria + ajustes",
+     "esperado": 10198.493403,
+     "obtenido": 10198.493403,
+     "diferencia": 0.0,
+     "ok": true,
+     "obligatoria": false
+    },
+    {
+     "prueba": "interna: saldo inicial = saldo final del mes anterior",
+     "esperado": 10017.036403,
+     "obtenido": 10017.036403,
+     "diferencia": 0.0,
+     "ok": true,
+     "obligatoria": false
+    },
+    {
+     "prueba": "participación externa + interna = 100%",
+     "esperado": 100.0,
+     "obtenido": 100.0,
+     "diferencia": 0.0,
+     "ok": true,
+     "obligatoria": false
+    }
+   ],
+   "estado": "validado",
+   "primera_deteccion": "2026-12-18"
   }
  },
  "fuente": "Ministerio de Economía y Finanzas, Dirección de Financiamiento Público",
@@ -95847,7 +96602,7 @@
  "unidad": "millones de USD",
  "universo": "Deuda pública total registrada por la DFP-MEF: Gobierno Central más instituciones descentralizadas con deuda registrada (el reporte 'Estado de la Deuda Pública Total por Sector Público' la separa). No es la deuda del SPNF ni del Sector Público consolidado.",
  "fecha_publicacion": "El MEF no publica la fecha de publicación de cada mes; 'primera_deteccion' es el día en que este proceso lo vio por primera vez.",
- "actualizado": "2026-12-16",
+ "actualizado": "2026-12-18",
  "reporte": {
   "id": 4,
   "nombre": "Rpt_SaldoDeudaPublica",

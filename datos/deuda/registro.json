@@ -499,10 +499,23 @@
    ],
    "revisados": [],
    "errores": []
+  },
+  {
+   "fecha": "2026-12-18T18:01:05+00:00",
+   "modo": "incremental",
+   "pedidos": {
+    "saldos": 13,
+    "cpp": 13
+   },
+   "nuevos": [
+    "2026-11"
+   ],
+   "revisados": [],
+   "errores": []
   }
  ],
  "ultimo_periodo": {
-  "saldos": "2026-10",
+  "saldos": "2026-11",
   "cpp": "2026-11"
  }
 }
