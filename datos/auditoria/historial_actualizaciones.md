@@ -13,3 +13,4 @@ amo amortización, intr intereses, cpp costo promedio); DGI = recaudación de la
 | 2026-12-16 21:34 UTC | Deuda MEF | solo archivos de respaldo (sin cambios en la página) | 4 | [ver](https://github.com/The-Iron-Cross/MacroPA/actions/runs/49910311346) |
 | 2026-12-18 18:01 UTC | Deuda MEF | nuevos: DMEF.tot 2026-11; DMEF.ext 2026-11; DMEF.int 2026-11; DMEF.des 2026-11; DMEF.amo 2026-11; DMEF.intr 2026-11; DMEF.cpp 2026-11; DMEF.cppe 2026-11; DMEF.cppi 2026-11 | 4 | [ver](https://github.com/The-Iron-Cross/MacroPA/actions/runs/50355394336) |
 | 2026-12-23 19:42 UTC | Recaudación DGI | solo archivos de respaldo (sin cambios en la página) | 4 | [ver](https://github.com/The-Iron-Cross/MacroPA/actions/runs/51421521315) |
+| 2026-12-24 19:40 UTC | Recaudación DGI | solo archivos de respaldo (sin cambios en la página) | 4 | [ver](https://github.com/The-Iron-Cross/MacroPA/actions/runs/51654437326) |
